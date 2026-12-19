@@ -1,0 +1,297 @@
+/*  Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px){
+
+    body{
+        padding-top: 0px;
+        }
+        .c_padding{
+            padding-top: 50px;
+            padding-bottom: 70px;
+        }
+       /* header start */
+
+       header{
+        padding: 10px 0px;
+       }
+       .menu ul li a {
+        padding: 10px 15px 0 !important;
+        font-size: 20px;
+        text-align: left;
+    }
+/* banner section start */
+
+.b_text{
+    text-align: center;
+    padding: 0px;
+
+}
+.b_h1 {
+    
+    font-size: 25px;
+    line-height: 35px;
+    margin: 0px 15px;
+}
+
+.b_p1 {
+    margin: 5px 0px;
+   
+}
+
+/* services start */
+
+.s_text {
+    text-align: center;
+    padding: 10px;
+}
+
+.s_h1 {
+    font-size: 34px;
+    line-height: 44px;
+}
+
+.s_item {
+    margin-top: 30px;
+    width: 100%;
+   padding: 20px 10px;
+   
+}
+.sr_img {
+    text-align: center;
+  padding: 10px;
+}
+.inner-project{
+    justify-content: center;
+}
+
+/* counter section */
+
+.c_fun{
+    margin: 0px;
+}
+
+
+/* 
+about start */
+
+.a_title {
+    text-align: center;
+}
+
+.a_text{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.a_item {
+    margin-top: 10px;
+}
+   
+
+
+
+/* team section start */
+
+.t_item {
+    /* border: 1px solid #21b573; */
+    padding: 20px 0px 0px;
+   
+}
+
+
+/* price section start */
+
+
+.p_text{
+    text-align: center;
+}
+
+
+/* subscribe start */
+
+.n_submit {
+    width: 100%;
+    height: 55px;
+   
+}
+
+
+/* footer section start */
+.f_icon {
+    text-align: center;
+}
+
+.f_text{
+    text-align: center;
+}
+
+
+}
+
+
+
+   
+
+/*  Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .c_padding{
+        padding-top: 50px;
+        padding-bottom: 70px;
+    }
+    /* header start */
+    header{
+        padding: 10px 0px;
+    }
+    .menu ul li a{
+      padding: 10px 15px 0 !important;
+      font-size: 20px;
+      text-align: left;
+    }
+   
+    /* banner start */
+
+    .b_text{
+        text-align: center;
+        padding: 0px;
+    
+    }
+    .b_h1 {
+        
+        font-size: 25px;
+        line-height: 35px;
+        margin: 0px 15px;
+    }
+    
+    .b_p1 {
+        margin: 5px 0px;
+       
+    }
+
+
+
+    /* services section start */
+
+    .s_text {
+        text-align: center;
+        padding: 10px;
+    }
+    
+    .s_h1 {
+        font-size: 34px;
+        line-height: 44px;
+    }
+    
+    .s_item {
+        margin-top: 30px;
+        width: 100%;
+        padding: 20px 10px;
+       
+    }
+    .sr_img {
+        text-align: center;
+        padding: 10px;
+    }
+
+
+/* about section start */
+
+.a_title {
+    text-align: center;
+}
+
+.a_text{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.a_item {
+    margin-top: 10px;
+}
+/*  team section start */
+
+.t_item {
+    /* border: 1px solid #21b573; */
+    padding: 20px 0px 0px;
+   
+}
+
+/* subscribe start */
+.n_input{
+   text-align: center;
+    height: 45px;
+    padding: 15px 25px;
+}
+
+.n_submit {
+    width: 100%;
+    height: 45px;
+    text-transform: uppercase;
+}
+
+/* footer start */
+
+.f_icon {
+    text-align: center;
+}
+
+.f_text{
+    text-align: center;
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* contact start */
+
+
+
+     /* footer start */
+
+   
+    
+
+
+
+
+
+
+    
+    
+
+
+/*  Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) { 
+
+/* banner start */
+
+
+
+
+    
+
+
+
+}
+
+/*  Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {  }
+
+/*  Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px)and (max-width: 1399.98px) {  }
+
+ /* Extra extra large devices (large desktops, 1400px and up) * */
+@media (min-width: 1400px){ 
+   
+   
+   
+ }
